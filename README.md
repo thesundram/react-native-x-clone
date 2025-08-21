@@ -1,8 +1,8 @@
-<h1 align="center">📱 React Native X Clone Tutorial 🚀</h1>
+<h1 align="center">📱 React Native X Clone APP 🚀</h1>
 
 ![Demo App](/mobile/assets/images/screenshot-for-readme.png)
 
-Welcome to the **X Clone** tutorial! In this course, you'll build a fully functional clone of the X (formerly Twitter) app using React Native — and deploy both frontend and backend with full authentication and cloud database integration.
+Welcome to the **X Clone** React Native App! I am going to build a fully functional clone of the X (formerly Twitter) app using React Native — and deploy both frontend and backend with full authentication and cloud database integration.
 
 ---
 
@@ -86,3 +86,52 @@ cd mobile
 npm install
 npx expo start
 ```
+
+---
+
+## 📚 Resource
+- [Clerk](https://clerk.com/)
+- [Arcjet](https://arcjet.com/)
+- [Cloudinary](https://cloudinary.com/)
+- [MongoDB](https://www.mongodb.com/)
+- [Express.js](https://expressjs.com/)
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- [Expo Router](https://expo.dev/guides/expo-router)
+
+---
+
+## 🎉 Get Started
+
+1. Clone the repository
+2. Run `npm install`
+3. Run `npx expo start`
+4. Run `npx expo start --android` or `npx expo start --ios`
+
+---
+
+## 📝 License
+
+MIT License
+
+Copyright (c) 2025 [Sundram Pandey](https://github.com/thesundram)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
